@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="./script.js" type="text/javascript" defer></script>
+  </head>
+  <body>
+    <!-- Container-->
+    <div class="container">
+      <div class="playField">
+        <div class="animation" onmouseover="hover()" onmouseout="hover()"></div>
+        <div class="goal"></div>
+      </div>
+      <div class="score">Score:</div>
+      <button class="NewGameBtn" onclick="newGoalPosition(event)">
+        New Game
+      </button>
+      <button class="clear" onclick="clean()">Clear</button>
+      <!-- Controls -->
+      <div class="controls-grid">
+        <button class="UpLeft">↖</button>
+        <button class="Up">↑</button>
+        <button class="UpRight">↗</button>
+        <button class="Left">←</button>
+        <button class="AnimateBtn" onclick="move()">Animate</button>
+        <button class="Right">→</button>
+        <button class="DownLeft">↙</button>
+        <button class="Down">↓</button>
+        <button class="DownRight">↘</button>
+        <!-- <button class="DownRight" onclick="controls(event)">↘</button> -->
+      </div>
+    </div>
+    <!-- <div id="output"></div> -->
+  </body>
+</html>
